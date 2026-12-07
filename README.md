@@ -14,7 +14,7 @@
 
 ### Sobre Mim
 
-Graduando em Ciência da Computação com interesse prático em **Segurança Defensiva e Ofenciva (Blue Team e Red Team)**, análise de baixo nível em sistemas operacionais, administração de redes e arquitetura de dados. No momento trabalho com Data Analytics, porem em processo de transição para Cybersegurança. Atualmente desenvolvo provas de conceito (PoCs) para compreender mecanismos internos do Windows/Linux, monitoramento de integridade e mitigação de ameaças.
+Graduando em Ciência da Computação com interesse prático em **Segurança Defensiva e Ofensiva (Blue Team e Red Team)**, análise de baixo nível em sistemas operacionais, administração de redes e arquitetura de dados. No momento trabalho com Data Analytics, porém em processo de transição para Cibersegurança. Atualmente desenvolvo provas de conceito (PoCs) para compreender mecanismos internos do Windows/Linux, monitoramento de integridade e mitigação de ameaças.
 
 - **Estudando atualmente:** Win32 API Internals, Segurança Ofensiva/Defensiva, Análise de Tráfego de Rede e Linux.
 - **Projetos em Destaque:** Monitor de Integridade de Arquivos (`FIM`) em Python e PoC de Hooks de Teclado (`WH_KEYBOARD_LL`) em C.
