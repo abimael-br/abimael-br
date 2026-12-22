@@ -3,7 +3,7 @@
 # Olá, eu sou o Abimael Maidana 👋
 
 **Estudante de Ciência da Computação (7º Semestre) • Universidade La Salle**  
-*Foco em Cibersegurança, Redes de Computadores e Infraestrutura*
+*Foco em Cibersegurança e Infraestrutura*
 
 [![Email](https://img.shields.io/badge/Email-abimelsouza65%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abimelsouza65@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-abimael--br-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abimael-br)
