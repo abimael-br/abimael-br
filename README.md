@@ -23,6 +23,7 @@ Graduando em Ciência da Computação com interesse prático em **Segurança Def
 
 ### Tecnologias & Ferramentas
 
+[![Cibersegurança, Redes & Sistemas](https://skillicons.dev/icons?i=c,py,linux,windows)](https://skillicons.dev)
 ---
 
 ### Projetos em Destaque no Portfólio
