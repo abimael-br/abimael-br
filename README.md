@@ -25,9 +25,7 @@ Graduando em Ciência da Computação com interesse prático em **Segurança Def
 
 [![Tecnologias](https://skillicons.dev/icons?i=c,py,linux,kali,windows,bash,anaconda,lua,git,github,godot,mongodb,mysql,js,html,css&perline=8)](https://skillicons.dev)
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,py,linux,kali,windows,bash,anaconda,lua,git,github,godot,mongodb,mysql,js,html,css&perline=16" height="40" alt="Skill Icons" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="40" alt="Oracle" />
-</p>
+
 ---
 
 ### Projetos em Destaque no Portfólio
