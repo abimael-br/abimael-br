@@ -24,6 +24,7 @@ Graduando em Ciência da Computação com interesse prático em **Segurança Def
 ### Tecnologias & Ferramentas
 
 [![Tecnologias & Ferramentas](https://skillicons.dev/icons?i=c,py,linux,windows,anaconda,lua,git,github,godot,mongodb,mysql,js,html,css&perline=14)](https://skillicons.dev)
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" height="36" alt="Nmap" />
 ---
 
 ### Projetos em Destaque no Portfólio
