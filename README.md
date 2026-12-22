@@ -40,6 +40,6 @@ Graduando em Ciência da Computação com interesse prático em **Segurança Def
 
 <div align="center">
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=abimael-br&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abimael-maidana-de-souza-b4bb2a372/)
 
 </div>
